@@ -18,7 +18,7 @@ Repository with projects and practice work developed in **Power BI**, including 
 ## ¿¿?? How to use ¿¿??
 
 1. Clone the repository:
-   git clone https://github.com/your-username/POWER-BI.git
+   git clone https://github.com/ANDYAGUIRRE10/POWER-BI.git
 2. Open the `.pbix` files with **Power BI Desktop**.
 3. Explore each folder to see the available projects.
 
