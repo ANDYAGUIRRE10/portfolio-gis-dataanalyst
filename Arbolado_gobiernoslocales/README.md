@@ -82,6 +82,7 @@ La cobertura y el nivel de detalle de la información dependen de las condicione
 ---
 
 **Proyecto desarrollado por un equipo de tres profesionales de Geografía
-Gianni Cervetti
-Nicolas Sulligoy
-Andrés Aguirre**
+
+- Gianni Cervetti
+- Nicolas Sulligoy
+- Andrés Aguirre**
