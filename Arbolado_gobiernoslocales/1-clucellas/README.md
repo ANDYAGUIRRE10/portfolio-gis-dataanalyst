@@ -41,7 +41,7 @@ Construir una base de datos geográfica del arbolado público observable en el �
 
 Representación cartográfica de los ejemplares arbóreos identificados y georreferenciados durante el relevamiento.
 
-![Mapa general del arbolado general](Arbolado_gobiernoslocales/1-clucellas/arbolado general.jpeg.jpeg)
+![Mapa general del arbolado general](Arbolado_gobiernoslocales/1-clucellas/arboladogeneral.jpeg.jpeg)
 
 ### Arbolado de alineación
 
