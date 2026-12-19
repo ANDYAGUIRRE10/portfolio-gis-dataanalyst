@@ -40,8 +40,8 @@ Construir una base de datos geográfica del arbolado público observable en el �
 ### Arbolado general y de alineación
 
 <p align="center">
-  <img src="Arbolado_gobiernoslocales/1-clucellas/arboladogeneral.jpeg" width="48%">
-  <img src="Arbolado_gobiernoslocales/1-clucellas/arboladoalineacion.jpeg" width="48%">
+  <img src="arboladogeneral.jpeg" width="48%">
+  <img src="arboladoalineacion.jpeg" width="48%">
 </p>
 
 ![Mapa general del arbolado general](arboladogeneral.jpeg)
