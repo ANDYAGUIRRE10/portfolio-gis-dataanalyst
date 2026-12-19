@@ -47,7 +47,7 @@ Representación cartográfica de los ejemplares arbóreos identificados y georre
 
 Representación del arbolado que se ecuentra en los bordes de las manzanas urbanas.
 
-![Mapa del arbolado de alineación](arbolado alineacion.jpeg)
+![Mapa del arbolado de alineación](1-clucellas/arboladoalineacion.jpeg)
 
 ## Productos generados
 
